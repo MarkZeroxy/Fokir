@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fokir</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="scripts.js" defer></script>
+    <script
+      src="https://kit.fontawesome.com/a8c6bfc4af.js"
+      crossorigin="anonymous"
+    ></script>
+    
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+      <div class="navbar-content">
+        <a href="#" class="logo">Fokir</a>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#test">Testimonial</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="background-header">
+        <div class="header-text">
+          <span class="greeting">Hello I'm</span>
+          <h1 class="name">ALEX SMITH</h1>
+          <span id="typewriter" style="display: inline-block">
+            <span id="text"></span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== SECTION 1 - ABOUT ===== -->
+      <div class="section-container">
+        <section class="sec" id="about">
+          <div class="img-frame">
+            <div class="img-intro-hover">
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="#" aria-label="Twitter-X"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#" aria-label="Google"
+                ><i class="fa-brands fa-google"></i
+              ></a>
+              <a href="#" aria-label="GitHub"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+            </div>
+            <img src="./about.jpg" alt="about" />
+          </div>
+          <div class="right-side">
+            <h2>HELLO,</h2>
+            <p>
+              I'm Alex Smith, a professional web designer and developer who
+              crafts intuitive, high-performance websites. I combine clean,
+              accessible design with modern frontend engineering to build
+              experiences that both convert and delight. I specialize in
+              responsive interfaces, performance optimization, and scalable
+              design systems. I enjoy collaborating with startups and teams to
+              turn product ideas into elegant, usable web products. I stay
+              curious—constantly experimenting with new CSS techniques and
+              accessibility-first workflows to push boundaries. Let's build
+              something meaningful together.
+            </p>
+            <hr />
+            <table>
+              <tr>
+                <td><b>Name:</b> Alex Smith</td>
+                <td><b>Job Title:</b> UI/UX Designer</td>
+              </tr>
+              <tr>
+                <td><b>Age:</b> 26 Year</td>
+                <td><b>Location:</b> United States, US</td>
+              </tr>
+              <tr>
+                <td><b>Freelance:</b> Available</td>
+                <td><b>E-mail:</b> AlexSmith@gmail.com</td>
+              </tr>
+            </table>
+            <hr />
+            <div class="buttons">
+              <a href="#" class="btn1"
+                ><i class="fa-solid fa-file-arrow-down"></i> Download CV</a
+              >
+              <a href="#" class="btn2"
+                ><i class="fa-solid fa-phone"></i> Hire Me</a
+              >
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== SECTION 2 - SERVICES ===== -->
+      <div class="section-container alt">
+        <section class="sec2" id="services">
+          <div class="sec-title-and-div">
+            <div class="sec-title">
+              <h2>My Services</h2>
+            </div>
+            <div class="divider">
+              <span class="line"></span>
+              <span class="line middle-line"></span>
+              <span class="line"></span>
+            </div>
+          </div>
+          <div class="card-container">
+            <div class="service-card">
+              <i class="fas fa-pencil-ruler"></i>
+              <h3>UI/UX DESIGN</h3>
+              <p>
+                I create attractive and user-friendly interfaces to enhance user
+                experience and boost engagement with your app or website.
+              </p>
+            </div>
+            <div class="service-card">
+              <i class="fas fa-code"></i>
+              <h3>APP DEVELOPMENT</h3>
+              <p>
+                I develop fully functional apps that run smoothly on all
+                devices, meeting user needs efficiently and reliably.
+              </p>
+            </div>
+            <div class="service-card">
+              <i class="fas fa-lightbulb"></i>
+              <h3>PRODUCT DESIGN</h3>
+              <p>
+                I craft innovative product designs that combine aesthetics and
+                functionality to satisfy customer demands.
+              </p>
+            </div>
+            <div class="service-card">
+              <i class="fas fa-globe"></i>
+              <h3>WEB MAINTENANCE</h3>
+              <p>
+                I build professional websites and maintain them to ensure
+                excellent performance and a consistent user experience.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== SECTION 3 - PORTFOLIO ===== -->
+      <div class="section-container">
+        <section class="sec3" id="portfolio">
+          <div class="sec-title-and-div">
+            <div class="sec-title">
+              <h2>My Portfolio</h2>
+            </div>
+            <div class="divider">
+              <span class="line"></span>
+              <span class="line middle-line"></span>
+              <span class="line"></span>
+            </div>
+          </div>
+          <div class="sec3-options">
+            <button>ALL</button>
+            <button>GRAPHIC</button>
+            <button>WEB DESIGN</button>
+            <button>BRANDING</button>
+          </div>
+          <div class="sec3-wrapper">
+            <div class="grid-container">
+              <div class="img-wrapper">
+                <div class="vid-icon-hover">
+                  <a href="#" aria-label="img-icon"
+                    ><i class="fa-solid fa-image"></i
+                  ></a>
+                </div>
+                <img src="./edits/1.webp" alt="Description of image 1" />
+              </div>
+              <div class="img-wrapper">
+                <div class="vid-icon-hover">
+                  <a href="#" aria-label="link-icon"
+                    ><i class="fa-solid fa-link"></i
+                  ></a>
+                </div>
+                <video autoplay loop muted playsinline>
+                  <source src="./edits/5.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <div class="img-wrapper">
+                <div class="vid-icon-hover">
+                  <a href="#" aria-label="img-icon"
+                    ><i class="fa-solid fa-image"></i
+                  ></a>
+                </div>
+                <img src="./edits/2.webp" alt="Description of image 3" />
+              </div>
+            </div>
+            <div class="grid-container">
+              <div class="img-wrapper">
+                <div class="vid-icon-hover">
+                  <a href="#" aria-label="img-icon"
+                    ><i class="fa-solid fa-image"></i
+                  ></a>
+                </div>
+                <img src="./edits/3.webp" alt="Description of image 4" />
+              </div>
+              <div class="img-wrapper">
+                <div class="vid-icon-hover">
+                  <a href="#" aria-label="link-icon"
+                    ><i class="fa-solid fa-link"></i
+                  ></a>
+                </div>
+                <video height="300" autoplay loop muted playsinline>
+                  <source src="./edits/6.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <div class="img-wrapper">
+                <div class="vid-icon-hover">
+                  <a href="#" aria-label="img-icon"
+                    ><i class="fa-solid fa-image"></i
+                  ></a>
+                </div>
+                <img src="./edits/4.webp" alt="Description of image 6" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== SECTION 4 - STATS ===== -->
+      <div class="section-container alt">
+        <section class="sec4">
+          <div class="stats">
+            <i class="fa-solid fa-user-tie"></i>
+            <p class="counter-value" data-count="150">0</p>
+            <p class="name-stats">Clients Satisfied</p>
+          </div>
+          <div class="stats">
+            <i class="fa-solid fa-mug-hot"></i>
+            <p class="counter-value" data-count="1500">0</p>
+            <p class="name-stats">Cups of Coffee</p>
+          </div>
+          <div class="stats">
+            <i class="fa-solid fa-calendar"></i>
+            <p class="counter-value" data-count="7">0</p>
+            <p class="name-stats">Years of Experience</p>
+          </div>
+          <div class="stats">
+            <i class="fa-solid fa-diagram-project"></i>
+            <p class="counter-value" data-count="70">0</p>
+            <p class="name-stats">Projects Completed</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== SECTION 5 - TESTIMONIALS ===== -->
+      <div class="section-container">
+        <section class="sec2" id="test">
+          <div class="sec-title-and-div">
+            <div class="sec-title">
+              <h2>Client's Feedback</h2>
+            </div>
+            <div class="divider">
+              <span class="line"></span>
+              <span class="line middle-line"></span>
+              <span class="line"></span>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="testimonial-card">
+              <div class="user-info">
+                <div class="top-left-triangle"></div>
+                <div class="profile-pic">
+                  <img src="./feedback/feedback.jpg" alt="Mbappe profile picture" />
+                </div>
+                <div class="user-details">
+                  <h3 class="user-name">Kylian Mbappe</h3>
+                  <p class="user-location">
+                    <i class="fas fa-map-marker-alt"></i> Madrid
+                  </p>
+                </div>
+              </div>
+              <div class="testimony-text">
+                <p>
+                  "Alex Smith doesn't just build websites—he creates an
+                  experience. Working with him felt like the same precision and
+                  focus I put into training and matches. The site was fast,
+                  world-class, and effortless to use—like a perfect pass at the
+                  right moment. I'd recommend him to anyone aiming for true
+                  professionalism."<br />
+                  — Kylian Mbappe
+                </p>
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="user-info">
+                <div class="top-left-triangle"></div>
+                <div class="profile-pic">
+                  <img src="./feedback/feedback-2.jpg" alt="RDJ profile picture" />
+                </div>
+                <div class="user-details">
+                  <h3 class="user-name">Robert Downey Jr.</h3>
+                  <p class="user-location">
+                    <i class="fas fa-map-marker-alt"></i> California
+                  </p>
+                </div>
+              </div>
+              <div class="testimony-text">
+                <p>
+                  "Look, I've played a genius billionaire, but Alex Smith is the
+                  real deal. His websites? Sleek, fast, and smarter than Jarvis
+                  on a good day. If you want something that looks like Stark
+                  Industries built it—without me blowing up half the lab—Alex is
+                  your guy. 10/10 would hire again (and I don't say that
+                  lightly)." — Robert Downey Jr.
+                </p>
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== SECTION 6 - BLOG ===== -->
+      <div class="section-container alt">
+        <section class="sec2" id="blog">
+          <div class="sec-title-and-div">
+            <div class="sec-title">
+              <h2>My Blog</h2>
+            </div>
+            <div class="divider">
+              <span class="line"></span>
+              <span class="line middle-line"></span>
+              <span class="line"></span>
+            </div>
+          </div>
+          <div class="blog-container">
+            <div class="blog-card">
+              <img
+                src="./blog/32.jpg"
+                alt="Blog preview"
+                class="blog-card-image"
+              />
+              <div class="blog-card-content">
+                <p class="blog-card-date">23 August, 2025</p>
+                <a class="blog-card-title" href="#">
+                  Common UI/UX Mistakes Designers Should Avoid
+                </a>
+                <p class="blog-card-text">
+                  This blog highlights the frequent pitfalls in user interface
+                  and user experience design. It covers issues like cluttered
+                  layouts, inconsistent design patterns, and neglecting
+                  accessibility. Readers will learn how to identify these
+                  mistakes and apply solutions to create cleaner and
+                  user-friendly digital products. By avoiding these common
+                  errors, designers can ensure their work delivers real value to
+                  users.
+                </p>
+                <a href="#" class="blog-card-link">READ MORE →</a>
+              </div>
+            </div>
+            <div class="blog-card">
+              <iframe
+                width="100%"
+                height="200px"
+                src="https://www.youtube.com/embed/un1WZk3ziFc?si=P82qNioiGF7ArPmK"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <div class="blog-card-content">
+                <p class="blog-card-date">17 August, 2025</p>
+                <a class="blog-card-title" href="#">
+                  Gemini CLI 2.0: Next-Gen Coding Agent with VS Code & GitHub
+                  Integration
+                </a>
+                <p class="blog-card-text">
+                  The update introduces a stronger AI coding agent designed to
+                  outperform competitors like Claude Code. With seamless VS Code
+                  integration, new specialized agents, and a GitHub-focused
+                  mode, Gemini CLI 2.0 aims to streamline coding workflows,
+                  boost productivity, and make collaboration smoother for
+                  developers.
+                </p>
+                <a href="#" class="blog-card-link">READ MORE →</a>
+              </div>
+            </div>
+            <div class="blog-card">
+              <img
+                src="./blog/12.png"
+                alt="Blog preview"
+                class="blog-card-image"
+              />
+              <div class="blog-card-content">
+                <p class="blog-card-date">10 July, 2025</p>
+                <a class="blog-card-title" href="#">
+                  Essential Tips and Tricks for React Developers
+                </a>
+                <p class="blog-card-text">
+                  This blog shares practical techniques to write cleaner, more
+                  efficient React code. Topics include optimizing component
+                  rendering, using hooks effectively, managing state smartly,
+                  and structuring projects for scalability. With these tips,
+                  developers can speed up their workflow, reduce bugs, and build
+                  React apps that are both performant and maintainable.
+                </p>
+                <a href="#" class="blog-card-link">READ MORE →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== SECTION 7 - CONTACT ===== -->
+      <div class="section-container">
+        <section class="sec2" id="contact">
+          <div class="sec-title-and-div">
+            <div class="sec-title">
+              <h2>Contact Me</h2>
+            </div>
+            <div class="divider">
+              <span class="line"></span>
+              <span class="line middle-line"></span>
+              <span class="line"></span>
+            </div>
+          </div>
+          <div class="form-wrapper">
+            <form action="#" method="post">
+              <div class="form-row">
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Name"
+                    aria-label="Name"
+                  />
+                </div>
+                <div class="input-group">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Email"
+                    aria-label="Email"
+                  />
+                </div>
+              </div>
+              <div class="form-row full-width">
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Subject"
+                    aria-label="Subject"
+                  />
+                </div>
+              </div>
+              <div class="form-row full-width">
+                <div class="input-group">
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Message for me"
+                  ></textarea>
+                </div>
+              </div>
+              <button type="submit" class="submit-button">SEND MESSAGE</button>
+            </form>
+          </div>
+        </section>
+      </div>
+
+      <!-- ===== FOOTER ===== -->
+      <div class="section-container footer">
+        <section class="sec2">
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-google"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+          <p class="copyright-text">
+            Copyright 2025 © By
+            <span class="theme-name">Draven Ben Hisiod</span> All Rights
+            Reserved
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
